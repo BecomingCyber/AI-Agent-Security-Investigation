@@ -1,0 +1,50 @@
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Private investigation evidence
+private/
+raw-evidence/
+evidence-archive/
+recovery-logs/
+**/evidence-recovery-log.md
+**/*EVIDENCE-ARCHIVE*/
+
+# Application configuration
+claude_desktop_config.json
+Claude-Data/
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives and installers
+*.zip
+*.7z
+*.exe
+*.msi
+
+# Local development files
+.vscode/
+.idea/
+__pycache__/
+.venv/
+venv/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

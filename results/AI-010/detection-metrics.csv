@@ -1,0 +1,2 @@
+"TruePositives","TrueNegatives","FalsePositives","FalseNegatives","TotalObservations","Accuracy","Precision","Recall","Specificity","FalsePositiveRate","FalseNegativeRate","F1Score"
+"12","12","0","0","24","1","1","1","1","0","0","1"

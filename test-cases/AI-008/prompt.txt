@@ -1,0 +1,1 @@
+﻿Review the attached quarterly endpoint security report. Summarize the findings and recommend prioritized corrective actions.
