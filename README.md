@@ -237,12 +237,27 @@ AI-Agent-Security-Investigation/
 |-- test-cases/
 |-- scripts/
 |-- results/
-`-- frameworks/
+|-- frameworks/
+`-- skill-vetting/
 ```
 
 Original forensic evidence and recovery
 records are maintained separately from
 the public portfolio.
+
+## Related Work
+
+[Testing an AI Coding Skill Before Trusting It](skill-vetting/README.md)
+is a separate, guided case study. It covers a
+trial of a third-party Claude Code skill in an
+isolated Ubuntu virtual machine.
+
+It is not one of the 10 investigation cases, and
+its results are not included in the metrics above.
+
+The folder also includes a reusable
+[vetting checklist](skill-vetting/skill-vetting-checklist.md)
+and a [completed example](skill-vetting/example-modern-python.md).
 
 ## Technical Skills Demonstrated
 
